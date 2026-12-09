@@ -17,7 +17,7 @@
 		"@types/sanitize-html": "^2.16.1",
 		"esbuild": "0.28.1",
 		"eslint": "^9.19.0",
-		"eslint-plugin-obsidianmd": "^0.4.2",
+		"eslint-plugin-obsidianmd": "^0.6.0",
 		"obsidian": "latest",
 		"tslib": "2.4.0",
 		"typescript": "4.7.4"
