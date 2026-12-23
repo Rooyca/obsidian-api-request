@@ -39,6 +39,22 @@ show: $.quotes.USD.price
 
 > 64149.230100840585
 
+## Consultar el saldo de una cuenta NANO (XNO)
+
+Los nodos de Nano responden JSON-RPC en un único endpoint `POST`, sin clave de API. El saldo se devuelve en unidades raw (1 XNO = 10^30 raw); todas las acciones del nodo están en la [documentación del protocolo RPC](https://docs.nano.org/commands/rpc-protocol/).
+
+~~~markdown
+```req
+url: https://node.somenano.com/proxy
+method: post
+headers: {"Content-Type": "application/json"}
+body: {"action": "account_balance", "account": "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"}
+show: $.balance
+```
+~~~
+
+> 325586539664609129644855132177
+
 ## Obtener el clima
 
 ~~~makdown

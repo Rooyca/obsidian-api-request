@@ -39,6 +39,22 @@ show: $.quotes.USD.price
 
 > 64149.230100840585
 
+## Check a NANO (XNO) account balance
+
+Nano nodes answer JSON-RPC over a single `POST` endpoint, so no API key is needed. The balance comes back in raw units (1 XNO = 10^30 raw); the full list of node actions is in the [RPC protocol docs](https://docs.nano.org/commands/rpc-protocol/).
+
+~~~markdown
+```req
+url: https://node.somenano.com/proxy
+method: post
+headers: {"Content-Type": "application/json"}
+body: {"action": "account_balance", "account": "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"}
+show: $.balance
+```
+~~~
+
+> 325586539664609129644855132177
+
 ## Get the weather
 
 ~~~makdown
