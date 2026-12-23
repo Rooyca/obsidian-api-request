@@ -39,6 +39,22 @@ show: $.quotes.USD.price
 
 > 64149.230100840585
 
+## 查询 NANO (XNO) 账户余额
+
+Nano 节点通过单个 `POST` 端点提供 JSON-RPC，无需 API 密钥。余额以 raw 为单位返回（1 XNO = 10^30 raw）；所有节点操作见 [RPC 协议文档](https://docs.nano.org/commands/rpc-protocol/)。
+
+~~~markdown
+```req
+url: https://node.somenano.com/proxy
+method: post
+headers: {"Content-Type": "application/json"}
+body: {"action": "account_balance", "account": "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"}
+show: $.balance
+```
+~~~
+
+> 325586539664609129644855132177
+
 ## 获取天气信息
 
 ~~~makdown
