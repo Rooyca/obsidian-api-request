@@ -14,7 +14,7 @@
 	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^16.11.6",
-		"@types/sanitize-html": "^2.16.1",
+		"@types/sanitize-html": "^2.16.2",
 		"esbuild": "0.28.1",
 		"eslint": "^9.19.0",
 		"eslint-plugin-obsidianmd": "^0.6.0",
